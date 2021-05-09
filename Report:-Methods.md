@@ -23,11 +23,14 @@ map back to the reference genomes.
 
 PROKKA
 
-To think about:
-- What types of features are detected by the software? Which ones are more reliable
-a priori?
+Prokka is a software pipeline that is a combination of different prokaryotic genome annotation tools. The software annotates a combination of structural and functional features, by identifying as well as predicting genetic elements that are encoded by the genome.
+Although the Prokka strategy is a good technique, due to the nature of this pipeline software it create mistakes in the outputs. This is because of the combination of several programs within this software, therefore extensive manual curation might be needed, but it is a good starting point.
+
 - How many features of each kind are detected in your contigs? Do you detect the
 same number of features as the authors? How do they differ?
+
+
+
 - Why is it more difficult to do the functional annotation in eukaryotic genomes?
 - How many genes are annotated as ‘hypothetical protein’? Why is that so? How
 would you tackle that problem?
