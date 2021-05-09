@@ -1,6 +1,6 @@
 Assembly Evaluation 
 
-Report plan:
+QUAST
 
 QUAST evaluates how good a newly generated genome assembly is. It can work
 both with and without a reference genome to compare with, and accepts multiple
@@ -16,11 +16,14 @@ For the Prokka software I used the efaecium contigs.fasta output from the previo
 The output of Prokka consists of a .gff output which can be viewed in the Artemis program. 
 
 
+RNA mapping
+
 BWA
 
 Aligning read is another analysis that was carried out to determining the reads coverage, and improve or correct the assembly from the analysis in the previous steps. For aligning reads against the reference I used a package called BWA.
 BWA can mapp low divergent sequences against the reference genome. 
 
+Read counts
 
 HTSeq
 
