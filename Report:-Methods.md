@@ -64,6 +64,15 @@ relate to the type of sequencing data you are mapping?
 
 HTSeq
 
+After mapping the RNA reads I carried a read counting analysis.
+This step is essential for observing particular gene expressions and for further analysis of differential expression analysis. 
+For this I used HTSeq which is a Python based package, that counts the read maps on genomic features. 
+
+The data input for this method involves a sorted BAM alignment file from the previous analysis step. 
+For converting the compressed fastq files into a BAM file and sorting the alignment I used Samtools.
+
+ 
+
 To think about:
 - What is the distribution of the counts per gene? Are most genes expressed? How
 many counts would indicate that a gene is expressed?
@@ -73,6 +82,9 @@ from the read counts?
 
 
 DESeq2
+
+This method estimates the variance mean dependence in the counted reads against the gene features under the different conditions that were tested, DESeq2 is one example of this analysis.
+
 
 To think about:
 - If your expression results differ from those in the published article, why could it be?
