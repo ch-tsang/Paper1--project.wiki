@@ -26,6 +26,11 @@ PROKKA
 Prokka is a software pipeline that is a combination of different prokaryotic genome annotation tools. The software annotates a combination of structural and functional features, by identifying as well as predicting genetic elements that are encoded by the genome.
 Although the Prokka strategy is a good technique, due to the nature of this pipeline software it create mistakes in the outputs. This is because of the combination of several programs within this software, therefore extensive manual curation might be needed, but it is a good starting point.
 
+For the Prokka software I used the efaecium contigs.fasta output from the previous Quast step. 
+The output of Prokka consists of a .gff output which can be viewed in the Artemis program. 
+
+  
+
 - How many features of each kind are detected in your contigs? Do you detect the
 same number of features as the authors? How do they differ?
 
@@ -40,6 +45,9 @@ softwares?
 
 
 BWA
+
+Aligning read is another analysis that was carried out to determining the reads coverage, and improve or correct the assembly from the analysis in the previous steps. For aligning reads against the reference I used a package called BWA.
+BWA can mapp low divergent sequences against the reference genome. 
 
 To think about:
 - What percentage of your reads map back to your contigs? Why do you think that
