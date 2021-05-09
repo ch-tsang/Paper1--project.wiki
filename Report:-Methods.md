@@ -23,7 +23,8 @@ BWA
 Aligning read is another analysis that was carried out to determining the reads coverage, and improve or correct the assembly from the analysis in the previous steps. For aligning reads against the reference I used a package called BWA.
 BWA can mapp low divergent sequences against the reference genome. 
 
-Read counts
+
+Differential expression
 
 HTSeq
 
