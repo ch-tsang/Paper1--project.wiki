@@ -1,10 +1,15 @@
+CANU
+
+
+
 Assembly Evaluation 
 
 QUAST
 
-QUAST evaluates how good a newly generated genome assembly is. It can work
+QUAST is a python based software that evaluates how good a newly generated genome assembly is. It can work
 both with and without a reference genome to compare with, and accepts multiple
 assemblies.
+For this project the type of data used for QUAST consisted of the contig output file from the Canu software analysis (the step previous to this step.)
 
 
 PROKKA
