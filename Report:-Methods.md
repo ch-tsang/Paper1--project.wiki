@@ -30,7 +30,8 @@ BWA
 Aligning read is another analysis that was carried out to determining the reads coverage, and improve or correct the assembly from the analysis in the previous steps. For aligning reads against the reference I used a package called BWA.
 BWA can mapp low divergent sequences against the reference genome. 
 
-For this method, an index was created ///////////////
+For this method, an index was created by using the BWA index option that is built in the software.
+Once the index files are created, the alignment can be carried out.  
 
 Differential expression
 
@@ -41,7 +42,8 @@ This step is essential for observing particular gene expressions and for further
 For this I used HTSeq which is a Python based package, that counts the read maps on genomic features. 
 
 The data input for this method involves a sorted BAM alignment file from the previous analysis step as well as index files. 
-The index files were created by ////////////////
+The index files were created by using the .............
+
 For converting the compressed fastq files into a BAM file and sorting the alignment I used Samtools.
 
 
