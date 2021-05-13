@@ -1,6 +1,8 @@
+DNA assembly
+
 CANU
 
-
+Canu is a de novo shotgun method that looks at the whole genome, and it is designed for long read sequencing. 
 
 Assembly Evaluation 
 
@@ -9,7 +11,7 @@ QUAST
 QUAST is a python based software that evaluates how good a newly generated genome assembly is. It can work
 both with and without a reference genome to compare with, and accepts multiple
 assemblies.
-For this project the type of data used for QUAST consisted of the contig output file from the Canu software analysis (the step previous to this step.)
+For this project the type of data used for QUAST consisted of the contig output file from the Canu software analysis (the DNA assembly step previous to this step.)
 
 
 PROKKA
@@ -28,6 +30,7 @@ BWA
 Aligning read is another analysis that was carried out to determining the reads coverage, and improve or correct the assembly from the analysis in the previous steps. For aligning reads against the reference I used a package called BWA.
 BWA can mapp low divergent sequences against the reference genome. 
 
+For this method, an index was created ///////////////
 
 Differential expression
 
@@ -37,7 +40,8 @@ After mapping the RNA reads I carried a read counting analysis.
 This step is essential for observing particular gene expressions and for further analysis of differential expression analysis. 
 For this I used HTSeq which is a Python based package, that counts the read maps on genomic features. 
 
-The data input for this method involves a sorted BAM alignment file from the previous analysis step. 
+The data input for this method involves a sorted BAM alignment file from the previous analysis step as well as index files. 
+The index files were created by ////////////////
 For converting the compressed fastq files into a BAM file and sorting the alignment I used Samtools.
 
 
