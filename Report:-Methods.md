@@ -1,21 +1,21 @@
-DNA assembly
+# **DNA assembly**
 
-CANU
+## CANU
 
 Canu is a de novo shotgun method that looks at the whole genome, and it is designed for long read sequencing. It is also good for data such as Pacbio and Oxford Nanopore, however for this particular project I only used Pacbio data. 
 Canu consists of three stages: correction, trimming and assembly, and depending on the biological question or project one can carry out all three or just one of the three. 
 For this project I carried out all three stages to the Pacbio data and once the correction, trimming and assembly was completed the output contains a range of different files including a contig file, which can be further used in assembly evaluation. 
 
-SPADES
+## SPADES
 
 Spades is an DNA assembly toolkit that can provide hybrid assemblies meaning that it can combine long and short reads, i.e Illmunia and Pacbio data. This particular software can also work with paired-end reads, mate-pairs and unpaired reads. 
 The Spades algorithm uses k-mers for building the de Bruijn graph and further performs a graph-theoretical operation, which are based on graph structure, coverage and sequence lengths of the data in question. 
 For this DNA assembly I only used the Illumina data. 
 
 
-Assembly Evaluation 
+# **Assembly Evaluation **
 
-QUAST
+## QUAST
 
 QUAST is a python based software that evaluates how good a newly generated genome assembly is. It can work
 both with and without a reference genome to compare with, and accepts multiple
@@ -24,7 +24,7 @@ For this project the type of data used for QUAST consisted of the contig output 
 The output from the QUAST assembly evaluation included a range of files including a contigs report and an overall report. All of these outputs collectively summarises the quality assessment of the DNA assembly from Canu.
 Whereas Prokka can annotate the DNA assembly from Canu.
 
-PROKKA
+## PROKKA
 
 Prokka is a software pipeline that is a combination of different prokaryotic genome annotation tools. The software annotates a combination of structural and functional features, by identifying as well as predicting genetic elements that are encoded by the genome.
 Although the Prokka strategy is a good technique, due to the nature of this pipeline software it create mistakes in the outputs. This is because of the combination of several programs within this software, therefore extensive manual curation might be needed, but it is a good starting point.
@@ -33,9 +33,9 @@ For the Prokka software I used the efaecium contigs.fasta output from the previo
 The output of Prokka consists of a .gff output which can be viewed in the Artemis program. 
 
 
-RNA mapping
+# **RNA mapping**
 
-BWA
+## BWA
 
 Aligning read is another analysis that was carried out to determining the reads coverage, and improve or correct the assembly from the analysis in the previous steps. For aligning reads against the reference I used a package called BWA.
 BWA can mapp low divergent sequences against the reference genome. 
@@ -43,10 +43,11 @@ BWA can mapp low divergent sequences against the reference genome.
 For this method, we firstly created an index with the efaecium genome file using the BWA index option that is built in the software, this index will be named as genome.fa.
 Once the index files are created, the alignment can be carried out.  
 The data input for this analysis were the trim paired genome files, which will be used as a reference against the index file made previously.
+Furthermore, the output files of the BWA I directly piped them into a sorted.bam format using the Samtools software.
 
-Differential expression
+# **Differential expression**
 
-HTSeq
+## HTSeq
 
 After mapping the RNA reads I carried a read counting analysis.
 This step is essential for observing particular gene expressions and for further analysis of differential expression analysis. 
@@ -58,6 +59,6 @@ The index and sorted files were created by using Samtools, once this was done th
 
 The output from the HTSeq
 
-DESeq2
+## DESeq2
 
 This method estimates the variance mean dependence in the counted reads against the gene features under the different conditions that were tested, DESeq2 is one example of this analysis.
