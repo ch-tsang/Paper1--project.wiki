@@ -2,7 +2,14 @@ DNA assembly
 
 CANU
 
-Canu is a de novo shotgun method that looks at the whole genome, and it is designed for long read sequencing. 
+Canu is a de novo shotgun method that looks at the whole genome, and it is designed for long read sequencing. It is also good for data such as Pacbio and Oxford Nanopore, however for this particular project I only used Pacbio data. 
+Canu consists of three stages: correction, trimming and assembly, and depending on the biological question or project one can carry out all three or just one of the three. 
+For this project I carried out all three stages to the Pacbio data and once the correction, trimming and assembly was completed the output contains a range of different files including a contig file, which can be further used in assembly evaluation. 
+
+SPADES
+
+Spades is an DNA assembly toolkit that can provide hybrid assemblies meaning that it can combine long and short reads, i.e Illmunia and Pacbio data. This particular software can also work with paired-end reads, mate-pairs and unpaired reads.
+For this DNA assembly the only the Illumina data was used to carry out the spades software.
 
 Assembly Evaluation 
 
