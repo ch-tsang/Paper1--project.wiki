@@ -20,15 +20,16 @@ QUAST
 QUAST is a python based software that evaluates how good a newly generated genome assembly is. It can work
 both with and without a reference genome to compare with, and accepts multiple
 assemblies.
-For this project the type of data used for QUAST consisted of the contig output file from the Canu software analysis (the DNA assembly step previous to this step.)
-
+For this project the type of data used for QUAST consisted of the contig output file from the Canu software analysis with the PacBio data (the DNA assembly step previous to this step.)
+The output from the QUAST assembly evaluation included a range of files including a contigs report and an overall report. All of these outputs collectively summarises the quality assessment of the DNA assembly from Canu.
+Whereas Prokka can annotate the DNA assembly from Canu.
 
 PROKKA
 
 Prokka is a software pipeline that is a combination of different prokaryotic genome annotation tools. The software annotates a combination of structural and functional features, by identifying as well as predicting genetic elements that are encoded by the genome.
 Although the Prokka strategy is a good technique, due to the nature of this pipeline software it create mistakes in the outputs. This is because of the combination of several programs within this software, therefore extensive manual curation might be needed, but it is a good starting point.
 
-For the Prokka software I used the efaecium contigs.fasta output from the previous Quast step. 
+For the Prokka software I used the efaecium contigs.fasta output from the previous step. 
 The output of Prokka consists of a .gff output which can be viewed in the Artemis program. 
 
 
