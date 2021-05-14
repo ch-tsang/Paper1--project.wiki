@@ -8,8 +8,10 @@ For this project I carried out all three stages to the Pacbio data and once the 
 
 SPADES
 
-Spades is an DNA assembly toolkit that can provide hybrid assemblies meaning that it can combine long and short reads, i.e Illmunia and Pacbio data. This particular software can also work with paired-end reads, mate-pairs and unpaired reads.
-For this DNA assembly the only the Illumina data was used to carry out the spades software.
+Spades is an DNA assembly toolkit that can provide hybrid assemblies meaning that it can combine long and short reads, i.e Illmunia and Pacbio data. This particular software can also work with paired-end reads, mate-pairs and unpaired reads. 
+The Spades algorithm uses k-mers for building the de Bruijn graph and further performs a graph-theoretical operation, which are based on graph structure, coverage and sequence lengths of the data in question. 
+For this DNA assembly I only used the Illumina data. 
+
 
 Assembly Evaluation 
 
