@@ -2,7 +2,10 @@ Include:
 
 The biological interpretations and conclusions of your results
 
-QUAST results:
+### Canu
+
+
+### QUAST results
 
 Things to write about.......
 
@@ -15,7 +18,7 @@ Is this expected?
 Does that mean your assembly is bad? Why?
 
 
-Prokka results:
+### Prokka results
 
 Things to write about........
 
@@ -31,14 +34,14 @@ Why is it more difficult to do the functional annotation in eukaryotic genomes?
 How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
 
 * From the results obtained in Prokka they are 1,865 genes that are annotated as ‘hypothetical protein.’ An ‘hypothetical protein’ refers to a protein which has been predicted but it is expressed in vivo due to the lack of experimental evidence, meaning that the function is unknown. Moreover, they are characterised by an low identity comparison to proteins with a known function.
-
+A way to tackle this problem...................
 
 How can you evaluate the quality of the obtained functional annotation?
 
 How comparable are the results obtained from two different structural annotation softwares?
 
 
-BWA reaults:
+### BWA reaults
 
 Things to write about........
 
@@ -50,7 +53,7 @@ What do you interpret from your read coverage differences across the genome?
 Do you see big differences between replicates?
 
 
-HTSeq results:
+### HTSeq results
 
 Things to write about.......
 
@@ -58,7 +61,7 @@ What is the distribution of the counts per gene? Are most genes expressed? How m
 In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
 
-DESq2 results:
+### DESq2 results
 
 Things to write about........
 
