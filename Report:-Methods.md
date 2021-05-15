@@ -40,8 +40,10 @@ BWA
 Aligning read is another analysis that was carried out to determining the reads coverage, and improve or correct the assembly from the analysis in the previous steps. For aligning reads against the reference I used a package called BWA.
 BWA can mapp low divergent sequences against the reference genome. 
 
-For this method, we firstly created an index with the efaecium genome file using the BWA index option that is built in the software, this index will be named as genome.fa.
-Once the index files are created, the alignment can be carried out.  
+Due to this paper having two types of conditions, the RNA mapping was carried out using both the paired trimmed RNA sequence BH data and the RNA sequence serum data.
+
+For this method, we firstly created an index using the efaecium genome file using the BWA index option that is built in the software, this index will be named as genome.fa.
+Once the index files were created, the alignment can be carried out.  
 The data input for this analysis were the trim paired genome files, which will be used as a reference against the index file made previously.
 Furthermore, the output files of the BWA I directly piped them into a sorted.bam format using the Samtools software.
 
@@ -51,9 +53,9 @@ HTSeq
 
 After mapping the RNA reads I carried a read counting analysis.
 This step is essential for observing particular gene expressions and for further analysis of differential expression analysis. 
-For this I used HTSeq which is a Python based package, that counts the read maps on genomic features. 
+For this I used HTSeq which is a Python based package, that counts the read maps on genomic features.  
 
-The data input for this method involves a indexed and sorted BAM alignment files from the previous analysis step as well as index files. 
+The data input for this method also involved an indexed and sorted BAM alignment files from the previous analysis step as well as index files. 
 The index and sorted files were created by using Samtools, once this was done the HTSeq can be performed.
 (Furthermore, due to storage the files had to be in a BAM format and not a SAM format due to their file sizes.)
 
@@ -62,3 +64,5 @@ The output from the HTSeq
 DESeq2
 
 This method estimates the variance mean dependence in the counted reads against the gene features under the different conditions that were tested, DESeq2 is one example of this analysis.
+
+For this analysis the data input consisted of the HTSeq results and these 
