@@ -26,6 +26,8 @@ How many features of each kind are detected in your contigs? Do you detect the s
 
 Why is it more difficult to do the functional annotation in eukaryotic genomes?
 
+* When it comes to eukaryotes it is more difficult to do functional annotations for a number of reasons because 1) genes can be interrupted by introns and 2) the size of eukaryotic genomes and the large amount of eukaryotic repetitive DNA can make sequencing more difficult.
+
 How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
 
 How can you evaluate the quality of the obtained functional annotation?
