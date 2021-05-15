@@ -59,7 +59,7 @@ The data input for this method also involved an indexed and sorted BAM alignment
 The index and sorted files were created by using Samtools, once this was done the HTSeq can be performed.
 (Furthermore, due to storage the files had to be in a BAM format and not a SAM format due to their file sizes.)
 
-The output from the HTSeq
+The results from the HTSeq consisted of a table containing each gene count and in order to use this results for differential expression analysis within DESeq will be carried out next.
 
 DESeq2
 
