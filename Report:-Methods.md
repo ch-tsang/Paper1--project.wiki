@@ -65,4 +65,4 @@ DESeq2
 
 This method estimates the variance mean dependence in the counted reads against the gene features under the different conditions that were tested, DESeq2 is one example of this analysis.
 
-For this analysis the data input consisted of the HTSeq results and these 
+For this analysis the data input consisted of the HTSeq results.................
