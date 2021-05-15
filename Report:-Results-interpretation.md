@@ -20,8 +20,6 @@ Does that mean your assembly is bad? Why?
 
 ### Prokka results
 
-Things to write about........
-
 How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
 * Based on the research by Zhang et al. (2017) they had found 15 different contigs including one contig covering the entire 2.77 Mbp chromosome. In comparison to my own results where I had found 61 contigs, these results differ from the results in the study.
@@ -37,6 +35,8 @@ How many genes are annotated as ‘hypothetical protein’? Why is that so? How 
 A way to tackle this problem of an gene with an unknown function is to validate this protein. The gene within the results is expressed and validation of this can simply involve a qPCR. 
 
 How can you evaluate the quality of the obtained functional annotation?
+
+* 
 
 How comparable are the results obtained from two different structural annotation softwares?
 
