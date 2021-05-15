@@ -34,7 +34,7 @@ Why is it more difficult to do the functional annotation in eukaryotic genomes?
 How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
 
 * From the results obtained in Prokka they are 1,865 genes that are annotated as ‘hypothetical protein.’ An ‘hypothetical protein’ refers to a protein which has been predicted but it is expressed in vivo due to the lack of experimental evidence, meaning that the function is unknown. Moreover, they are characterised by an low identity comparison to proteins with a known function.
-A way to tackle this problem...................
+A way to tackle this problem of an gene with an unknown function is to validate this protein. The gene within the results is expressed and validation of this can simply involve a qPCR. 
 
 How can you evaluate the quality of the obtained functional annotation?
 
