@@ -49,7 +49,14 @@ How comparable are the results obtained from two different structural annotation
 Things to write about........
 
 What percentage of your reads map back to your contigs? Why do you think that is?
-What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+What potential issues can cause mRNA reads not to map properly to genes in the chromosome? 
+
+Do you expect this to differ between prokaryotic and eukaryotic projects?
+
+* In general there are differences between prokaryotic and eukaryotic, meaning that there should be a difference in these two projects.
+Prokaryotes mRNA are polycistronic and their transcriptions are coupled, whereas eukaryotes mRNA is monocistronic and their transcriptions occurs after the completion of transcription. 
+Therefore, the analysis of an prokaryotic should differ to eukaryotic projects.
+
 What percentage of reads map to genes?
 How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
 What do you interpret from your read coverage differences across the genome?
