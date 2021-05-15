@@ -33,6 +33,7 @@ How many genes are annotated as ‘hypothetical protein’? Why is that so? How 
 
 * From the results obtained in Prokka they are 1,865 genes that are annotated as ‘hypothetical protein.’ An ‘hypothetical protein’ refers to a protein which has been predicted but it is expressed in vivo due to the lack of experimental evidence, meaning that the function is unknown. Moreover, they are characterised by an low identity comparison to proteins with a known function.
 A way to tackle this problem of an gene with an unknown function is to validate this protein. The gene within the results is expressed and validation of this can simply involve a qPCR. 
+In short, qPCR is a technique used to transcribe RNA into DNA by reverse transcriptase from total RNA or messenger RNA (mRNA), which can be used as a prediction of function. 
 
 How can you evaluate the quality of the obtained functional annotation?
 
@@ -40,6 +41,7 @@ How can you evaluate the quality of the obtained functional annotation?
 
 How comparable are the results obtained from two different structural annotation softwares?
 
+* 
 
 ### BWA reaults
 
