@@ -28,9 +28,17 @@ Whereas, shorter k-mers are more sensitive to  small ambiguities also known as b
 
 Some assemblers can include a read-correction step before doing the assembly.
 What is this step doing?
+
+* Canu has a read correction step. 
+
 How different do different assemblers perform for the same data?
+
+* 
+
 Can you see any other letter appart from AGTC in your assembly? If so, what are
 those?
+
+* 
 
 
 ### QUAST results
