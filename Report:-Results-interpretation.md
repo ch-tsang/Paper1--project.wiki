@@ -22,7 +22,9 @@ benefits of choosing a small kmer? And a big k-mer?
 
 * A k-mer basically refers to  a sequence's subsequences of length.
 For example, a sequence of AGAT can have three 2-mers AG, GA, AT. 
-Therefore,the size of a k-mer is determined by the nucleotide sequence of a certain length.
+Therefore,the size of a k-mer is determined by the nucleotide sequence of a certain length. 
+Overall, a larger k-mer are more sensitive to sequencing errors compared to shorter k-mers, this is because larger k-mer can have more regions where it is similar, for example more repeats and paralogs. 
+Whereas, shorter k-mers are more sensitive to  small ambiguities also known as bubbles. Therefore there is a more likelihood to generate a single contig for a slightly noisy region, which can lead to smaller assembly sizes. 
 
 Some assemblers can include a read-correction step before doing the assembly.
 What is this step doing?
