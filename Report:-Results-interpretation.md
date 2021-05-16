@@ -29,7 +29,7 @@ Whereas, shorter k-mers are more sensitive to  small ambiguities also known as b
 Some assemblers can include a read-correction step before doing the assembly.
 What is this step doing?
 
-* Canu has a read correction step. 
+* Canu has a read correction step, which will improve the accuracy of the bases in reads.
 
 How different do different assemblers perform for the same data?
 
