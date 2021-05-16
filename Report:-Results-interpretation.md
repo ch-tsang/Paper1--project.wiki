@@ -22,6 +22,7 @@ benefits of choosing a small kmer? And a big k-mer?
 
 * A k-mer basically refers to  a sequence's subsequences of length.
 For example, a sequence of AGAT can have three 2-mers AG, GA, AT. 
+Therefore,the size of a k-mer is determined by the nucleotide sequence of a certain length.
 
 Some assemblers can include a read-correction step before doing the assembly.
 What is this step doing?
