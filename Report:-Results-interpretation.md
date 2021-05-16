@@ -75,7 +75,7 @@ How many counts would indicate that a gene is expressed?
 
 In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
-*  Metagenomic projects can be challenging due to only a very few samples typically showing high levels of dimensionality of the count data with also high levels of biological and technical variability present. Due to this lack of data this can impact on the statistical power for differential expression analysis. 
+*  Metagenomic projects can be challenging due to only a very few samples typically showing high levels of dimensions of the count data with also high levels of biological and technical variability present. Due to this lack of data and the sample size accessibility this can impact on the statistical power for differential expression analysis. 
 
 
 ### DESq2 results
