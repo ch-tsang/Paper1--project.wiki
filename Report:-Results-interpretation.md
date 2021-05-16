@@ -65,10 +65,17 @@ Do you see big differences between replicates?
 
 ### HTSeq results
 
-Things to write about.......
+What is the distribution of the counts per gene? Are most genes expressed? 
 
-What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
+* 
+
+How many counts would indicate that a gene is expressed?
+
+* 
+
 In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
+
+*  Metagenomic projects can be challenging due to only a very few samples typically showing high levels of dimensionality of the count data with also high levels of biological and technical variability present. Due to this lack of data this can impact on the statistical power for differential expression analysis. 
 
 
 ### DESq2 results
