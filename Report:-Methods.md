@@ -66,10 +66,11 @@ The data input for this method also involved an indexed and sorted BAM alignment
 The index and sorted files were created by using Samtools, once this was done the HTSeq can be performed.
 (Furthermore, due to storage the files had to be in a BAM format and not a SAM format due to their file sizes.)
 
-The results from the HTSeq consisted of a table containing each gene count and in order to use this results for differential expression analysis within DESeq will be carried out next.
+The results from the HTSeq consisted of a table containing each gene differential expression count and in order to use these results for comparable differential expression analysis a program called DESeq will be carried out next.
 
 DESeq2
 
 This method estimates the variance mean dependence in the counted reads against the gene features under the different conditions that were tested, DESeq2 is one example of this analysis.
 
-For this analysis the data input consisted of the HTSeq results.................
+For this analysis the data input consisted of the HTSeq results and a script containing these results will be run through R.
+The output of this analysis will contain a comparison of the different expression counts between the samples.
