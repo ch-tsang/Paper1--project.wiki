@@ -51,14 +51,18 @@ Whether you have obtained a good assembly or not is very much dependent on the p
 
 Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 
+* 
+
 How does your assembly compare with the reference assembly? What can have caused the differences?
 Why do you think your assembly is better/worse than the public one?
 
+* 
 
 When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.
 Is this expected?
 Does that mean your assembly is bad? Why?
 
+* 
 
 ### Prokka results
 
@@ -95,7 +99,12 @@ How comparable are the results obtained from two different structural annotation
 Things to write about........
 
 What percentage of your reads map back to your contigs? Why do you think that is?
+
+* 
+
 What potential issues can cause mRNA reads not to map properly to genes in the chromosome? 
+
+* 
 
 Do you expect this to differ between prokaryotic and eukaryotic projects?
 
@@ -105,9 +114,16 @@ Therefore, the analysis of an prokaryotic should differ to eukaryotic projects.
 
 What percentage of reads map to genes?
 How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
+
+* 
+
 What do you interpret from your read coverage differences across the genome?
+
+* 
+
 Do you see big differences between replicates?
 
+* 
 
 ### HTSeq results
 
