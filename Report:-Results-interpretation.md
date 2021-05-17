@@ -4,8 +4,13 @@ The biological interpretations and conclusions of the results
 
 What information can you get from the plots and reports given by the assembler (if
 you get any)?
+
+* 
+
 What intermediate steps generate informative output about the assembly?
 How many contigs do you expect? How many do you obtain?
+
+* 
 
 What is the difference between a ‘contig’ and a ‘unitig’?
 
