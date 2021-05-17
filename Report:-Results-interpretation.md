@@ -34,17 +34,17 @@ What is this step doing?
 
 How different do different assemblers perform for the same data?
 
-* 
+* Different assemblers can differ depending on the algorithm the technology has despite having input the same data.
 
-Can you see any other letter appart from AGTC in your assembly? If so, what are
+
+Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
 
-* 
+* Within the assembly other letters do occur such as GC. GC-content (or guanine-cytosine content) should be present as a representation percentage of the nitrogenous bases in DNA or RNA molecule that are either guanine (G) or cytosine (C). In this case, the results show that there is a GC content of 38% (according to the quast report)
+These results suggest a low coverage meaning that GC content having significantly decreased in coverage, this could be due to missing data.
 
 
 ### QUAST results
-
-Things to write about.......
 
 What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 
