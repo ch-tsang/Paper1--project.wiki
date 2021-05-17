@@ -67,7 +67,9 @@ When running metaQuast for a metagenome, it may happen that very few contigs map
 Is this expected?
 Does that mean your assembly is bad? Why?
 
-* 
+* metaQuast is a tool that evaluates the genome assembly based on the contig alignments to the reference; MetaQUAST will also attempts to filter any false positives by removing genomes with a contig coverage fraction of less than 10% (for all assemblies).
+Therefore if you have very few contigs mapping to the reference genome could mean a bad assembly in this case, because MetaQUAST takes paired read mappings in to consideration and applies a structural variation finding algorithm to detect breakpoints, which has proven to reduce errors and improve true assembly errors. 
+Meaning that the very few maps to reference could be due to another reason such as missing data during assembly.
 
 ### Prokka results
 
