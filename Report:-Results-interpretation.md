@@ -107,7 +107,7 @@ Do you see big differences between replicates?
 
 What is the distribution of the counts per gene? Are most genes expressed? 
 
-* 
+* Some genes are very highly expressed compared to others but not all/most genes are expressed. 
 
 How many counts would indicate that a gene is expressed?
 
