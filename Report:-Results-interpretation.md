@@ -26,6 +26,8 @@ Therefore,the size of a k-mer is determined by the nucleotide sequence of a cert
 Overall, a larger k-mer are more sensitive to sequencing errors compared to shorter k-mers, this is because larger k-mer can have more regions where it is similar, for example more repeats and paralogs. 
 Whereas, shorter k-mers are more sensitive to  small ambiguities also known as bubbles. Therefore there is a more likelihood to generate a single contig for a slightly noisy region, which can lead to smaller assembly sizes. 
 
+Furthermore, shorter k-mers are better in terms of representing the transcripts with low reads, but a problem with shorter k-mers is that there will be more false transcripts.
+
 Some assemblers can include a read-correction step before doing the assembly.
 What is this step doing?
 
