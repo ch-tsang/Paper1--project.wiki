@@ -43,7 +43,13 @@ those?
 * 
 ### QUAST results
 
-What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? 
+
+* N50,N90 are assembly statistics to help researchers know whether they have a good assembly or not. More specifically, N50 sorts the largest reads to the smallest and sums the contig lengths  > 50% of the bases in assembly size. 
+Furthermore, there are also independent resources that can help you evaluate the quality of your assembly. Some independent resources can estimate the genome size, predict any unexpected gene absences or generate physical maps/optical maps.
+Whether you have obtained a good assembly or not is very much dependent on the purpose and hypothesis of your project! 
+
+Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 
 How does your assembly compare with the reference assembly? What can have caused the differences?
 Why do you think your assembly is better/worse than the public one?
