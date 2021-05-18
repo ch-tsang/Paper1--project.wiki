@@ -1,4 +1,4 @@
-The biological interpretations and conclusions of the results
+The biological interpretations of the results
 
 ### Canu
 
@@ -178,8 +178,9 @@ This analysis method assumes Poisson and normalisation occurs by converting the 
 
 What would you do to increase the statistical power of your expression analysis?
 
-*
+* There are a range of different approaches to increase statistical power of the expression analysis. Increases the sample size could be a way, but increasing sample does not always help. Another method is to filter for transcriptomes, one can filter these by normalisation of the expression or filter by cluster based on similarity. So removing some variants contained in others which should reduce replicates and increase the statistical power of the expression analysis. 
 
 In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data?
 
-*
+* Metagenomics projects have a number of challenges which impacts the statistical power of the expression analysis. 
+Challenges including: error in the reads, repeats in the reads, Similar sequences between unrelated organisms and uneven coverage. Most "species" will have very low coverage, meaning that there won't be a lot to analysis and create low statistical power.
