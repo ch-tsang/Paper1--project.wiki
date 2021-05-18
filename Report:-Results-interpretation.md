@@ -167,7 +167,14 @@ What is the q-value and how does it differ from the p-value? Which one should yo
 
 Do you need a normalization step? What would you normalize against? Does DESeq do it?
 
-*
+* There are different ways to normalise the dataset. For example, units can be normalised for sequence length, by the total count. This particular method is useful to get an expression of genes, and one can compare transcripts within a sample but not across the samples. 
+Another method for normalisation is library size normalisation, where library size refers to the total number of mapped reads. The goal with this method is to make samples comparable by scaling the counts by the library size, (either library size options below):
+1. Upper Quartile (UQ) (EDASeq and edgeRin Bioconductor);
+2. Trimmed Mean of M-values (TMM) (edgeR in Bioconductor);
+3. Relative Log Expression (RLE) (DESeq2)
+
+* More specifically, DESeq does have its own method of normalisation.
+This analysis method assumes Poisson and normalisation occurs by converting the data from discrete to a more continuous distribution. 
 
 What would you do to increase the statistical power of your expression analysis?
 
