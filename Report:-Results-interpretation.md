@@ -10,7 +10,7 @@ you get any)?
 What intermediate steps generate informative output about the assembly?
 How many contigs do you expect? How many do you obtain?
 
-* 61 contigs were obtained
+* 9 contigs were obtained and based on the article they obtained 15 contigs.
 
 What is the difference between a ‘contig’ and a ‘unitig’?
 
