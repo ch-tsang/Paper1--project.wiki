@@ -45,7 +45,8 @@ How different do different assemblers perform for the same data?
 Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
 
-* 
+* I don't see other letters within the assembly.
+
 ### QUAST results
 
 What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? 
