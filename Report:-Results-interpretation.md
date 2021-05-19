@@ -88,7 +88,7 @@ Once visualised into Artemis Comparison Tool (ACT) ......................
 
 How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
-* Based on the research by Zhang et al. (2017) they had found 15 different contigs including one contig covering the entire 2.77 Mbp chromosome. In comparison to my own results where I had found 61 contigs, these results differ from the results in the study.
+* Based on the research by Zhang et al. (2017) they had found 15 different contigs including one contig covering the entire 2.77 Mbp chromosome. In comparison to my own results where I had found 9 contigs, these results differ from the results in the study.
 
 
 Why is it more difficult to do the functional annotation in eukaryotic genomes?
