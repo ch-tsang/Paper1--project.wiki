@@ -209,3 +209,9 @@ In the metagenomics project, the data doesn’t offer enough statistical power f
 
 * Metagenomics projects have a number of challenges which impacts the statistical power of the expression analysis. 
 Challenges including: error in the reads, repeats in the reads, Similar sequences between unrelated organisms and uneven coverage. Most "species" will have very low coverage, meaning that there won't be a lot to analysis and create low statistical power.
+
+
+**### Conclusion**
+
+The original aim for this project was to investigate and understand the growth of vancomycin-resistant Enterococcus faecium and understand the data as well as the results in detail. Based on all the results obtained, I do feel I have a far better grasp on the data used and why particular softwares as well as workflow was carried out. During this project I have gained a deeper knowledge in the complexity of the pros and limitations when it comes to the data used, the algorithms used and the interpretation of the results. 
+ 
