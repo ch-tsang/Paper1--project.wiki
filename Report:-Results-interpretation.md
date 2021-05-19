@@ -163,8 +163,10 @@ In the metagenomics project, the data doesn’t offer enough statistical power f
 
 ### DESq2 results
 
-Results: For DESq2 I had obtained a few graphs that showed a representation of ////////
-Overall, the results from DESeq did show a significance with a p value of 0.05. 
+Results: For DESq2 I had obtained a few graphs that showed a representation of the comparison of differential gene expression.
+Overall, the results from DESeq did show a significance with a p value of <0.05 among the statistical analysis.  
+A range of graphs were created to observe significance, for example, figure 1 shows genes with a log fold change value and the other presents the number of RNA reads found, these RNA reads have been normalised by DESeq for comparison. 
+
 
 If your expression results differ from those in the published article, why could it be?
 
