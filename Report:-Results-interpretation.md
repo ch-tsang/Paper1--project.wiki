@@ -140,7 +140,10 @@ Do you see big differences between replicates?
 
 ### HTSeq results
 
-Results:
+Results: The results here represents the the gene count which for this project are contained in 6 different .txt files, (3 file per condition.)
+Also, if a read overlaps with one or more exons of a gene, this will be counted for this gene and the results show the following output no_feature, ambiguous, too low aQual and not aligned. All 6 files contained no_feature of over 900000, meaning that HTSeq found a lot of reads that could not be mapped properly. 
+The reason for this could be due to .......
+
 
 What is the distribution of the counts per gene? Are most genes expressed? 
 
