@@ -54,7 +54,7 @@ those?
 ### QUAST results
 
 Results: the results show that there is a GC content of 38% (according to the quast report). The GC-content (or guanine-cytosine content) should be present as a representation percentage of the nitrogenous bases in DNA or RNA molecule that are either guanine (G) or cytosine (C). 
-Also, the L75 value is 1 which means that are is 1 contig containing ............ 
+Also, the L50 value is 1 which means that are is 1 contig containing half of the total base content of the assembly. Furthermore, the total length is 3153598 and the N50 results is 2775628. In order for there to be significance in the N50 value, the collection of contigs total length must be at least 50%) the total base content of the assembly. In this case, it is 88%, suggesting a significance and an overall good assembly.
 
 
 What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? 
