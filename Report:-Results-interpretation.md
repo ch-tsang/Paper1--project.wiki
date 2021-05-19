@@ -214,4 +214,4 @@ Challenges including: error in the reads, repeats in the reads, Similar sequence
 **### Conclusion**
 
 The original aim for this project was to investigate and understand the growth of vancomycin-resistant Enterococcus faecium and understand the data as well as the results in detail. Based on all the results obtained, I do feel I have a far better grasp on the data used and why particular softwares as well as workflow was carried out. During this project I have gained a deeper knowledge in the complexity of the pros and limitations when it comes to the data used, the algorithms used and the interpretation of the results. 
- 
+Enterococcus faecium is a very interesting subject that has a range of different gene expressions, where some are more highly expressed than others which creates its special function in being able to grow within the bloodstream of patients. 
