@@ -60,13 +60,13 @@ Whether you have obtained a good assembly or not is very much dependent on the p
 Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 
 * N50 would be the best to summarize the quality of the assembly. 
-The reason is because I think the contigs within the reads are quite long 
+The reason is because I think the contigs within the reads are quite long so N50 should be a good quality checker for the assembly. Based on N50 it is a measure of the quality assembled genomes that are fragmented in contigs of different lengths. The higher the N50 value the better the more continuous the reads.
 
 
 How does your assembly compare with the reference assembly? What can have caused the differences?
 Why do you think your assembly is better/worse than the public one?
 
-* 
+* I think in comparison to the reference assembly, my results have shown some missing data or missing contigs as I was expecting to have 15 and I also think I have less reads. 
 
 When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.
 Is this expected?
