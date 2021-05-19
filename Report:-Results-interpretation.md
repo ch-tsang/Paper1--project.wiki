@@ -84,10 +84,9 @@ Meaning that the very few maps to reference could be due to another reason such 
 
 Results: The results obtained consisted the following:
 Contigs:9, bases: 3153598, CDS: 3126, rRNA: 18, tRNA: 70 and tmRNA: 1. 
-By using the command: grep '>' PROKKA_02052017.ffn .faa | wc , I was able to observe the amount of annotated regions and the total amount of these that are protein coding, the results: 
-* The total annotated regions: 12378   142979
-* Protein coding genes: 12162    140228   
-Once visualised into Artemis Comparison Tool (ACT) ......................
+By using the command: grep '>' PROKKA (.ffn) (.faa) | wc , I was able to observe the amount of annotated regions and the total amount of these that are protein coding, the results: 
+* The total annotated regions: 142979
+* Protein coding genes: 140228   
 
 How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
