@@ -53,7 +53,9 @@ those?
 
 ### QUAST results
 
-Results:
+Results: the results show that there is a GC content of 38% (according to the quast report). The GC-content (or guanine-cytosine content) should be present as a representation percentage of the nitrogenous bases in DNA or RNA molecule that are either guanine (G) or cytosine (C). 
+Also, the L75 value is 1 which means that are is 1 contig containing ............ 
+
 
 What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? 
 
@@ -84,9 +86,6 @@ Meaning that the very few maps to reference could be due to another reason such 
 ### Prokka results
 
 Results:
-
-* Within the assembly other letters do occur such as GC. GC-content (or guanine-cytosine content) should be present as a representation percentage of the nitrogenous bases in DNA or RNA molecule that are either guanine (G) or cytosine (C). In this case, the results show that there is a GC content of 38% (according to the quast report)
-These results suggest a low coverage meaning that GC content having significantly decreased in coverage, this could be due to missing data.
 
 * The results obtained consisted the following:
 Contigs:9, bases: 3153598, CDS: 3126, rRNA: 18, tRNA: 70 and tmRNA: 1
