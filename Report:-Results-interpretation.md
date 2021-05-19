@@ -167,7 +167,7 @@ Results: For DESq2 I had obtained a few graphs that showed a representation of t
 Overall, the results from DESeq did show a significance with a p value of <0.05 among the two different conditions (BH and Serum).  
 A range of graphs were created to observe significance, for example, figure 1 (MA plot) shows genes with a log fold change value (plotted on the y-axis) and the other presents the number of RNA reads found, these RNA reads have been normalised by DESeq for comparison (plotted on the x-axis).
 In further detail, each gene is represented by a dot and the genes with an adjusted p value of below 0.1 are shown in the blue colour. 
-We can see from this graph and the way the grey dots narrow inwards, that the genes with a low count have a high variable count. 
+We can see from this graph and the way the grey dots narrow inwards, that the log changes in the genes with a low count have a high variable count. 
 Overall, despite a significant difference between the two conditions we can still improve on this dataset as the results do dependent on a number of variables like the number of RNA reads, and the amount of noise the data has.
 
 
@@ -177,11 +177,11 @@ If your expression results differ from those in the published article, why could
 
 How do the different samples and replicates cluster together?
 
-* Based on the MA plot (figure 1), 
+* Based on the MA plot (figure 1), the samples seem to be more clustered around the centre with the genes that do not have an adjusted p value narrowing inwards (grey dots), but because our plot has dots around the outside as well, it could suggest that the data has some noise that impacted on the log fold changes. 
 
 What effect and implications has the p-value selection in the expression results?
 
-*
+* 
 
 What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 
