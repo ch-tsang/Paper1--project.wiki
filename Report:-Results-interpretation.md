@@ -2,15 +2,17 @@ The biological interpretations of the results
 
 ### Canu
 
-What information can you get from the plots and reports given by the assembler (if
-you get any)?
+What information can you get from the plots and reports given by the assembler (if you get any)?
 
-* 
+* Canu results of corrected reads: there is a medium of 0 and a mean of 2013. N50 value is 6178 (all these results are based on without overlaps.)
+Furthermore, based on the expected corrected reads there is a 61.623 coverage, which should suggest a good assembly as it is over 50% and based on the N50 value, the higher the value the better as it suggests a more continuous assembly. 
+
 
 What intermediate steps generate informative output about the assembly?
 How many contigs do you expect? How many do you obtain?
 
-* 9 contigs were obtained and based on the article they obtained 15 contigs.
+* 9 contigs were obtained and based on the article they obtained 15 contigs. The reason for the difference could be due to data being lost during the process and this can happen depending on how the data was assembled. 
+There are some intermediate steps to generate informative output to increase  the coverage. For example, fragmentation can impact the assembly meaning that filtering the fragmentation out can help with a more informative output.  
 
 What is the difference between a ‘contig’ and a ‘unitig’?
 
@@ -57,7 +59,9 @@ Whether you have obtained a good assembly or not is very much dependent on the p
 
 Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 
-* 
+* N50 would be the best to summarize the quality of the assembly. 
+The reason is because I think the contigs within the reads are quite long 
+
 
 How does your assembly compare with the reference assembly? What can have caused the differences?
 Why do you think your assembly is better/worse than the public one?
@@ -76,6 +80,9 @@ Meaning that the very few maps to reference could be due to another reason such 
 
 * Within the assembly other letters do occur such as GC. GC-content (or guanine-cytosine content) should be present as a representation percentage of the nitrogenous bases in DNA or RNA molecule that are either guanine (G) or cytosine (C). In this case, the results show that there is a GC content of 38% (according to the quast report)
 These results suggest a low coverage meaning that GC content having significantly decreased in coverage, this could be due to missing data.
+
+* The results obtained consisted the following:
+Contigs:9, bases: 3153598, CDS: 3126, rRNA: 18, tRNA: 70 and tmRNA: 1
 
 How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
@@ -103,8 +110,6 @@ How comparable are the results obtained from two different structural annotation
 * 
 
 ### BWA reaults
-
-Things to write about........
 
 What percentage of your reads map back to your contigs? Why do you think that is?
 
