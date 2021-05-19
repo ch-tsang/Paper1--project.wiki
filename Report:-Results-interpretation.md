@@ -163,15 +163,16 @@ In the metagenomics project, the data doesn’t offer enough statistical power f
 
 ### DESq2 results
 
-Results:
+Results: For DESq2 I had obtained a few graphs that showed a representation of ////////
+Overall, the results from DESeq did show a significance with a p value of 0.05. 
 
 If your expression results differ from those in the published article, why could it be?
 
-*
+* The expression of the results does differ a little from the published article and this could be due to a number of reasons. For instance, these results can depend on the number of RNA reads one has and if certain reads were not mapped in the first place these will not show up in differential expression analysis. 
 
 How do the different samples and replicates cluster together?
 
-*
+* 
 
 What effect and implications has the p-value selection in the expression results?
 
@@ -179,7 +180,7 @@ What effect and implications has the p-value selection in the expression results
 
 What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 
-*
+* p- value is usually the proportion of the samples that have a particular attribute or distribution, so normally this threshold is <0.05, <5%. Whereas q- value refers to the expected proportion of values that are false positives among the dataset. 
 
 Do you need a normalization step? What would you normalize against? Does DESeq do it?
 
