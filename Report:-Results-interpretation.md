@@ -66,7 +66,8 @@ The reason is because I think the contigs within the reads are quite long so N50
 How does your assembly compare with the reference assembly? What can have caused the differences?
 Why do you think your assembly is better/worse than the public one?
 
-* I think in comparison to the reference assembly, my results have shown some missing data or missing contigs as I was expecting to have 15 and I also think I have less reads. 
+* I think in comparison to the reference assembly, my results have shown some missing data or missing contigs as I was expecting to have 15 and I also think I have less reads in general. 
+There are a few reasons why there is a difference, for instance it can depend on how it was assembled so I might have received more correction read errors. Another reason could be that there was a technical error, maybe my results contained more overlaps which impacted on the assembly or maybe there was missing data during the assembly process.
 
 When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.
 Is this expected?
@@ -105,11 +106,7 @@ How can you evaluate the quality of the obtained functional annotation?
 * There are different assessments to observe the quality of the functional annotation. One can examine the RNA seq read representation of the assembly,  so ideally at least ~80% of the input reads are represented by the transcriptome assembly should suggest good quality.
 Another method is to examine the representation of full length reconstructed protein coding genes, so one can simply search the assembled transcripts against a database with the known protein sequence and compare as well as observe the quality of the obtained functional annotation this way.
 
-How comparable are the results obtained from two different structural annotation softwares?
-
-* 
-
-### BWA reaults
+### BWA results
 
 What percentage of your reads map back to your contigs? Why do you think that is?
 
@@ -117,7 +114,7 @@ What percentage of your reads map back to your contigs? Why do you think that is
 
 What potential issues can cause mRNA reads not to map properly to genes in the chromosome? 
 
-* 
+* The quality of the sequencing can have an impact on the amount of reads mapped. Poor quality sequencing or possible exogenous RNA/DNA contamination can cause poor mapping. 
 
 Do you expect this to differ between prokaryotic and eukaryotic projects?
 
@@ -146,7 +143,8 @@ What is the distribution of the counts per gene? Are most genes expressed?
 
 How many counts would indicate that a gene is expressed?
 
-* 
+* The number of counts indicating that a gene is expressed depends on whether it is a prokaryote or a eukaryotes. 
+For example, eukaryotes have an expressed gene number in the range of 10,000-20,000. 
 
 In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
