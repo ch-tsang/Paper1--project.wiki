@@ -181,7 +181,8 @@ How do the different samples and replicates cluster together?
 
 What effect and implications has the p-value selection in the expression results?
 
-* 
+* The p value when it comes to expression is quite important, as the p value is the probability of results. Therefore, a small p-value can indicate a certain differential expression in the results, in this case of a small p-value it can indicate either over expression or under expression. 
+As the p-value is the measure of probability it can be used as a measure of which  differentially expressed genes to select as the p-value can be used as an "cut-off" point.
 
 What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 
