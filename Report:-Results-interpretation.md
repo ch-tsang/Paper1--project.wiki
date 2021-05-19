@@ -82,10 +82,9 @@ Meaning that the very few maps to reference could be due to another reason such 
 
 ### Prokka results
 
-Results:
-
-* The results obtained consisted the following:
+Results: The results obtained consisted the following:
 Contigs:9, bases: 3153598, CDS: 3126, rRNA: 18, tRNA: 70 and tmRNA: 1
+Once visualised into Artemis Comparison Tool (ACT) ......................
 
 How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
@@ -110,7 +109,7 @@ Another method is to examine the representation of full length reconstructed pro
 
 ### BWA results
 
-Results:
+Results:..........................
 
 What percentage of your reads map back to your contigs? Why do you think that is?
 
