@@ -2,6 +2,8 @@ The biological interpretations of the results
 
 ### Canu
 
+Results: 
+
 What information can you get from the plots and reports given by the assembler (if you get any)?
 
 * Canu results of corrected reads: there is a medium of 0 and a mean of 2013. N50 value is 6178 (all these results are based on without overlaps.)
@@ -51,6 +53,8 @@ those?
 
 ### QUAST results
 
+Results:
+
 What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? 
 
 * N50,N90 are assembly statistics to help researchers know whether they have a good assembly or not. More specifically, N50 sorts the largest reads to the smallest and sums the contig lengths  > 50% of the bases in assembly size. 
@@ -78,6 +82,8 @@ Therefore if you have very few contigs mapping to the reference genome could mea
 Meaning that the very few maps to reference could be due to another reason such as missing data during assembly.
 
 ### Prokka results
+
+Results:
 
 * Within the assembly other letters do occur such as GC. GC-content (or guanine-cytosine content) should be present as a representation percentage of the nitrogenous bases in DNA or RNA molecule that are either guanine (G) or cytosine (C). In this case, the results show that there is a GC content of 38% (according to the quast report)
 These results suggest a low coverage meaning that GC content having significantly decreased in coverage, this could be due to missing data.
@@ -108,6 +114,8 @@ Another method is to examine the representation of full length reconstructed pro
 
 ### BWA results
 
+Results:
+
 What percentage of your reads map back to your contigs? Why do you think that is?
 
 * 
@@ -137,6 +145,8 @@ Do you see big differences between replicates?
 
 ### HTSeq results
 
+Results:
+
 What is the distribution of the counts per gene? Are most genes expressed? 
 
 * Some genes are very highly expressed compared to others but not all/most genes are expressed. 
@@ -152,6 +162,8 @@ In the metagenomics project, the data doesn’t offer enough statistical power f
 
 
 ### DESq2 results
+
+Results:
 
 If your expression results differ from those in the published article, why could it be?
 
