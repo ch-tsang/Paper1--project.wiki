@@ -164,8 +164,11 @@ In the metagenomics project, the data doesn’t offer enough statistical power f
 ### DESq2 results
 
 Results: For DESq2 I had obtained a few graphs that showed a representation of the comparison of differential gene expression.
-Overall, the results from DESeq did show a significance with a p value of <0.05 among the statistical analysis.  
-A range of graphs were created to observe significance, for example, figure 1 shows genes with a log fold change value and the other presents the number of RNA reads found, these RNA reads have been normalised by DESeq for comparison. 
+Overall, the results from DESeq did show a significance with a p value of <0.05 among the two different conditions (BH and Serum).  
+A range of graphs were created to observe significance, for example, figure 1 (MA plot) shows genes with a log fold change value (plotted on the y-axis) and the other presents the number of RNA reads found, these RNA reads have been normalised by DESeq for comparison (plotted on the x-axis).
+In further detail, each gene is represented by a dot and the genes with an adjusted p value of below 0.1 are shown in the blue colour. 
+We can see from this graph and the way the grey dots narrow inwards, that the genes with a low count have a high variable count. 
+Overall, despite a significant difference between the two conditions we can still improve on this dataset as the results do dependent on a number of variables like the number of RNA reads, and the amount of noise the data has.
 
 
 If your expression results differ from those in the published article, why could it be?
@@ -174,7 +177,7 @@ If your expression results differ from those in the published article, why could
 
 How do the different samples and replicates cluster together?
 
-* 
+* Based on the MA plot (figure 1), 
 
 What effect and implications has the p-value selection in the expression results?
 
