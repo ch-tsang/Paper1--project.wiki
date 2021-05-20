@@ -87,6 +87,7 @@ Contigs:9, bases: 3153598, CDS: 3126, rRNA: 18, tRNA: 70 and tmRNA: 1.
 By using the command: grep '>' PROKKA (.ffn) (.faa) | wc , I was able to observe the amount of annotated regions and the total amount of these that are protein coding, the results: 
 * The total annotated regions: 142979
 * Protein coding genes: 140228   
+I assume the rest are non-protein coding genes.
 
 How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
