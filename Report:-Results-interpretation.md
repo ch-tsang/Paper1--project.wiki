@@ -3,7 +3,7 @@ The biological interpretations of the results
 
 ### Canu
 
-Results: Based on the canu results there is a 59.75% of coverage in reads that seem to be from unique portions of the genome and  a very low repeat count. The repeat count is 2.24%, which a very good and low value, we want this value to be low because it can cause potential for consensus errors which can impact on the assembly. In terms of low coverage, this is only at a 1.41% suggesting that there are high quality consensus. 
+**Results:** Based on the canu results there is a 59.75% of coverage in reads that seem to be from unique portions of the genome and  a very low repeat count. The repeat count is 2.24%, which a very good and low value, we want this value to be low because it can cause potential for consensus errors which can impact on the assembly. In terms of low coverage, this is only at a 1.41% suggesting that there are high quality consensus. 
 Based on these results the assembly seems to be good, however in comparison to the paper by Zhang et al it is very slightly worse. The expected contigs was 15 but I have 9, this could be due to a range of different reasons such as missing data or correction read errors. 
 Overall, the assembly based on my results the assembly seems to be of a good quality and has good coverage for further analysis.
 
@@ -51,7 +51,7 @@ How different do different assemblers perform for the same data?
 
 ### QUAST results
 
-Results: the results show that there is a GC content of 38% (according to the quast report). The GC-content (or guanine-cytosine content) should be present as a representation percentage of the nitrogenous bases in DNA or RNA molecule that are either guanine (G) or cytosine (C). 
+**Results:** the results show that there is a GC content of 38% (according to the quast report). The GC-content (or guanine-cytosine content) should be present as a representation percentage of the nitrogenous bases in DNA or RNA molecule that are either guanine (G) or cytosine (C). 
 Also, the L50 value is 1 which means that are is 1 contig containing half of the total base content of the assembly. Furthermore, the total length is 3153598 and the N50 results is 2775628. In order for there to be significance in the N50 value, the collection of contigs total length must be at least 50%) the total base content of the assembly. In this case, it is 88%, suggesting a significance and an overall good assembly.
 
 
@@ -83,7 +83,7 @@ Meaning that the very few maps to reference could be due to another reason such 
 
 ### Prokka results
 
-Results: The results obtained consisted the following:
+**Results:** The results obtained consisted the following:
 Contigs:9, bases: 3153598, CDS: 3126, rRNA: 18, tRNA: 70 and tmRNA: 1. 
 By using the command: grep '>' PROKKA (.ffn) (.faa) | wc , I was able to observe the amount of annotated regions and the total amount of these that are protein coding, the results: 
 * The total annotated regions: 142979
@@ -113,7 +113,7 @@ Another method is to examine the representation of full length reconstructed pro
 
 ### BWA results
 
-Results:..........................
+**Results:**..........................
 
 What percentage of your reads map back to your contigs? Why do you think that is?
 
@@ -144,7 +144,7 @@ Do you see big differences between replicates?
 
 ### HTSeq results
 
-Results: The results here represents the the gene count which for this project are contained in 6 different .txt files, (3 file per condition.)
+**Results:** The results here represents the the gene count which for this project are contained in 6 different .txt files, (3 file per condition.)
 Also, if a read overlaps with one or more exons of a gene, this will be counted for this gene and the results show the following output no_feature, ambiguous, too low aQual and not aligned. All 6 files contained no_feature of over 900000, meaning that HTSeq found a lot of reads that could not be mapped properly. 
 The reason for this could be due to the way the genes were mapped during BWA. Sometimes reads can have trouble mapping to the chromosome because of poor sequencing. 
 Furthermore, this might not be a mapping problem but simply the HTSeq software settings impacting the results. 
@@ -167,7 +167,7 @@ In the metagenomics project, the data doesn’t offer enough statistical power f
 
 ### DESq2 results
 
-Results: For DESq2 I had obtained a few graphs that showed a representation of the comparison of differential gene expression.
+**Results:** For DESq2 I had obtained a few graphs that showed a representation of the comparison of differential gene expression.
 Overall, the results from DESeq did show a significance with a p value of <0.05 among the two different conditions (BH and Serum).  
 A range of graphs were created to observe significance, for example, figure 1 (MA plot) shows genes with a log fold change value (plotted on the y-axis) and the other presents the number of RNA reads found, these RNA reads have been normalised by DESeq for comparison (plotted on the x-axis).
 In further detail, each gene is represented by a dot and the genes with an adjusted p value of below 0.1 are shown in the blue colour. 
