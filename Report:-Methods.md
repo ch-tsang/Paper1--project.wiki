@@ -41,6 +41,7 @@ The output of Prokka consists of a .gff output which can be viewed in the Artemi
 
 ### Synteny analysis
 
+The purpose for synteny analysis is to test and observe for homologous genes against different sequences. There are a number of reasons why one would carried this analysis out, such as observing whether genes reside on the same chromosome and other comparative reasons. 
 For this particular analysis I used my own assembly and blastn this against a related species called Enterococcus durans.
 Here, the results showed the alignment score and the alignment file of the blastn of these two sequences. 
 With the alignment file I used ACT to visualise the alignment, (all the results can be seen in the code section.)
