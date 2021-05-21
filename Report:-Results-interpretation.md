@@ -116,6 +116,8 @@ Another method is to examine the representation of full length reconstructed pro
 **Results**: The blastn alignment with my own assembly against the Enterococcus durans species showed a 97.89% percentage identity. 
 Score:616 and Evalue:1.1e-174
 
+For comparison, I also blastn the e.faecium complete genome (not my own assembly) and aligned this with the E.durans species: the percentage identity is 92.98%.
+
 ### BWA results
 
 **Results:**..........................
