@@ -3,7 +3,7 @@ The biological interpretations of the results
 
 ### Canu
 
-**Results:** Based on the canu results there is a 59.75% of coverage in reads that seem to be from unique portions of the genome and  a very low repeat count. The repeat count is 2.24%, which a very good and low value, we want this value to be low because it can cause potential for consensus errors which can impact on the assembly. In terms of low coverage, this is only at a 1.41% suggesting that there are high quality consensus. 
+**Results:** Based on the canu results there is a 59.75% overall coverage in reads that seem to be from unique portions of the genome and  a very low repeat count. The repeat count is 2.24%, which a very good and low value, we want this value to be low because it can cause potential for consensus errors which can impact on the assembly. In terms of low coverage, this is only at a 1.41% suggesting that there are high quality consensus. 
 Based on these results the assembly seems to be good, however in comparison to the paper by Zhang et al it is very slightly worse. The expected contigs was 15 but I have 9, this could be due to a range of different reasons such as missing data or correction read errors. 
 Overall, the assembly based on my results the assembly seems to be of a good quality and has good coverage for further analysis.
 
