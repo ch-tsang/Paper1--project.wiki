@@ -111,6 +111,10 @@ How can you evaluate the quality of the obtained functional annotation?
 * There are different assessments to observe the quality of the functional annotation. One can examine the RNA seq read representation of the assembly,  so ideally at least ~80% of the input reads are represented by the transcriptome assembly should suggest good quality.
 Another method is to examine the representation of full length reconstructed protein coding genes, so one can simply search the assembled transcripts against a database with the known protein sequence and compare as well as observe the quality of the obtained functional annotation this way.
 
+### Synteny results
+
+Results: ///////////////////////
+
 ### BWA results
 
 **Results:**..........................
