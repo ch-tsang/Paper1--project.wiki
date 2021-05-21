@@ -11,6 +11,7 @@ CANU
 
 Canu is a de novo shotgun method that looks at the whole genome, and it is designed for long read sequencing. It is also good for data such as Pacbio and Oxford Nanopore, however for this particular project I only used Pacbio data. 
 Canu consists of three stages: correction, trimming and assembly, and depending on the biological question or project one can carry out all three or just one of the three. 
+In Canu correction can improve the accuracy of the base reads; trimming will trim the reads to the portion that appears to be high-quality sequence, and removing any suspicious regions; and finally assembly involves the assembling the sequence from the stages previous.   
 For this project I carried out all three stages to the Pacbio data and once the correction, trimming and assembly was completed the output contains a range of different files including a contig file, which can be further used in assembly evaluation. 
 
 SPADES
