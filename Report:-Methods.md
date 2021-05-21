@@ -39,6 +39,12 @@ Although the Prokka strategy is a good technique, due to the nature of this pipe
 For the Prokka software I used the efaecium contigs.fasta output from the previous step. 
 The output of Prokka consists of a .gff output which can be viewed in the Artemis program. 
 
+### Synteny analysis
+
+For this particular analysis I used my own assembly and blastn this against a related species called Enterococcus durans.
+Here, the results showed the alignment score and the alignment file of the blastn of these two sequences. 
+With the alignment file I used ACT to visualise the alignment, (all the results can be seen in the code section.)
+
 
 ### RNA mapping
 
