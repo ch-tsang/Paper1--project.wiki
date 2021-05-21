@@ -1,6 +1,6 @@
 ### Background
 
-This project is based on a paper study by Zhang et al (2017) the main type of data used was PacBio and Illumina (for DNA assembly). Both of these data is based on a bacteria named Enterococcus faecium, which is the main bacteria in question within this article. Briefly, this article is about the gram positive bacterium Enterococcus faecium which has an involvement in  human gastrointestinal tract and the frequent cause of bloodstream infections in patients. This study explores the contribution and identifies the genes involved in the growth of E.faecium.
+This project is based on a paper study by Zhang et al (2017) is based on a bacteria named Enterococcus faecium, which is the main bacteria in question within this article. Briefly, this article is about the gram positive bacterium Enterococcus faecium which has an involvement in  human gastrointestinal tract and the frequent cause of bloodstream infections in patients. This study explores the contribution and identifies the genes involved in the growth of E.faecium.
 Furthermore, this study has two different types of conditions involving RNA sequence BH and RNA sequence serum, These two different types of data will later be used for the RNA mapping and differential expression. 
 
 The following methods used throughout this project were carried out to valid and fully understand the use of the different genmonic analysis techniques as well as fully grasping a deeper knowledge of the data used.
