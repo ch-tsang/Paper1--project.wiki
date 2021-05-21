@@ -114,7 +114,7 @@ Another method is to examine the representation of full length reconstructed pro
 ### Synteny results
 
 **Results**: The blastn alignment with my own assembly against the Enterococcus durans species showed a 97.89% percentage identity. 
-///////////////////
+Score:616 and Evalue:1.1e-174
 
 ### BWA results
 
