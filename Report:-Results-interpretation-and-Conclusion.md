@@ -131,11 +131,11 @@ How do the resulting hits vary when you change the minimum e-value?
 How is the alignment score calculated?
 
 * The alignment score is calculated  by the total combined sum of the substitution and gap scores of the alignment. Usually it is considered that the higher the alignment score the better the alignment. 
-Furthermore, 
+Furthermore, separately the substitution score can be seen with PAM, BLOSUM; and the gap scores calculated as the sum of G and gaps have gap opening penalties which impact the overall score.
 
 How important is the number of threads when you blast against a database, or against a particular sequence?
 
-* 
+* The number of threads can speed up the blast analysis.
 
 ### BWA results
 
