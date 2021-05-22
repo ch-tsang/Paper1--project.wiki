@@ -121,7 +121,14 @@ For comparison, I also blastn the e.faecium complete genome (not my own assembly
 
 ### BWA results
 
-**Results:**..........................
+**Results:**
+* Using command code: samtools flagstat .bam 
+(Sorted .bam files used.)
+
+Total amount of reads mapped:  
+* BH Trimmed paired reads (ERR1797972): 98.66% 
+* BH Trimmed paired reads (ERR1797973): 98.73%
+* BH Timmed paired reads (ERR1797974): 98.71%
 
 What percentage of your reads map back to your contigs? Why do you think that is?
 
