@@ -120,6 +120,23 @@ The total score is the total sum of alignment scores that match the query sequen
 For comparison, I also blastn the e.faecium complete genome (not my own assembly) and aligned this with the E.durans species: the percentage identity is 92.98%.
 The difference between these two results can be due to a number of different things as it depends on what types of method one does to the samples. For instance, because I corrected and trimmed my reads which improves the accuracy, maybe this also could have filtered some noise which could have increased the level of identity percentage. 
 
+How relevant is the output format that you choose?
+
+* 
+
+How do the resulting hits vary when you change the minimum e-value?
+
+* The smaller the e-value the higher the quality of the match against the database. So if the e-value is changed this can help your search in a better or higher quality match of your blast against the database.
+
+How is the alignment score calculated?
+
+* The alignment score is calculated  by the total combined sum of the substitution and gap scores of the alignment. Usually it is considered that the higher the alignment score the better the alignment. 
+Furthermore, 
+
+How important is the number of threads when you blast against a database, or against a particular sequence?
+
+* 
+
 ### BWA results
 
 **Results:**
