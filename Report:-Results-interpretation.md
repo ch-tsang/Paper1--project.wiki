@@ -134,6 +134,7 @@ Total amount of reads mapped:
 * Serum Trimmed paired reads (ERR1797971): 98.44% and 0.01% singleton
 
 Overall, we can say that the mapping was successful as more than 90% of the reads were mapped. 
+Furthermore, during the mapping process of the paired serum samples they all consisted of a 0.01% singleton result, meaning that a 0.01% of the mates were not present. This reason for this could be due to the data being lost during the mapping stage or it could have been lost prior through the pre-processing stages like the assembly. 
 
 What percentage of your reads map back to your contigs? Why do you think that is?
 
@@ -149,18 +150,15 @@ Do you expect this to differ between prokaryotic and eukaryotic projects?
 Prokaryotes mRNA are polycistronic and their transcriptions are coupled, whereas eukaryotes mRNA is monocistronic and their transcriptions occurs after the completion of transcription. 
 Therefore, the analysis of an prokaryotic should differ to eukaryotic projects.
 
-What percentage of reads map to genes?
-How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
+What percentage of reads map to genes? How many reads do not map to genes? 
 
-* 
+* There is a over 95% of reads being mapped to the genes and a less than 3% of reads that were not able to map. 
+* Furthermore, during the mapping of the serum condition, the BWA results did show a 0.01% singleton across all three of these maps. I believe the reason for this lost mate could be due to lost data during the mapping stage or prior such as the assembly stage.
 
 What do you interpret from your read coverage differences across the genome?
 
-* 
+* Based on these map results and read coverage, I can say that there was no miss assembly during the assembly process and there is a good read coverage across the genome. 
 
-Do you see big differences between replicates?
-
-* 
 
 ### HTSeq results
 
