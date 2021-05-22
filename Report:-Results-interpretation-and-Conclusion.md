@@ -122,7 +122,7 @@ The difference between these two results can be due to a number of different thi
 
 How relevant is the output format that you choose?
 
-* 
+* The format output is very important, as it depends on what you want to do with the output. For instance, one can choose FASTA aligned, complete sequence, HTML or even a text file. These all depend on the hypothesis of the research, if one is interested in only the aligned file or a complete sequence. Also, certain further analysis programs may only allow certain formats of output files so it is important keep all this in mind while choosing the format. 
 
 How do the resulting hits vary when you change the minimum e-value?
 
@@ -135,7 +135,7 @@ Furthermore, separately the substitution score can be seen with PAM, BLOSUM; and
 
 How important is the number of threads when you blast against a database, or against a particular sequence?
 
-* The number of threads can speed up the blast analysis.
+* The number of threads can be important depending on the data. Threading in blast is usually a shared memory space and the number of threads can speed up the analysis.
 
 ### BWA results
 
