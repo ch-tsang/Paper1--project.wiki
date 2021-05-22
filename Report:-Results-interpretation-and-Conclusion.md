@@ -186,6 +186,15 @@ In the metagenomics project, the data doesn’t offer enough statistical power f
 Overall, the results from DESeq did show a significance with a p value of <0.05 among the two different conditions (BH and Serum).  
 A range of graphs were created to observe significance, for example, figure 1 (MA plot) shows genes with a log fold change value (plotted on the y-axis) and the other presents the number of RNA reads found, these RNA reads have been normalised by DESeq for comparison (plotted on the x-axis).
 In further detail, each gene is represented by a dot and the genes with an adjusted p value of below 0.1 are shown in the blue colour. 
+
+LFC results p value <0.1:
+* LFC >0 (up): 1166, 40%
+* LFC <0 (down): 1180, 41%
+
+LFC results p value <0.05:
+* LFC >0 (up): 1128, 39%
+* LFC <0 (down): 1141, 39%
+
 We can see from this graph and the way the grey dots narrow inwards, that the log changes in the genes with a low count have a high variable count. 
 Overall, despite a significant difference between the two conditions we can still improve on this dataset as the results do dependent on a number of variables like the number of RNA reads, and the amount of noise the data has.
 
