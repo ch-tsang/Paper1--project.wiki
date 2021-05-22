@@ -118,6 +118,7 @@ Total score:95471 and E-value: 0.
 The total score is the total sum of alignment scores that match the query sequence. Based on the e-value it shows significance as the closer the value is to zero, the more significant. Therefore, the alignment of Enterococcus durans and e.faecium shows to be significantly homologous.
 
 For comparison, I also blastn the e.faecium complete genome (not my own assembly) and aligned this with the E.durans species: the percentage identity is 92.98%.
+The difference between these two results can be due to a number of different things as it depends on what types of method one does to the samples. For instance, because I corrected and trimmed my reads which improves the accuracy, maybe this also could have filtered some noise which could have increased the level of identity percentage. 
 
 ### BWA results
 
@@ -135,10 +136,6 @@ Total amount of reads mapped:
 
 Overall, we can say that the mapping was successful as more than 90% of the reads were mapped. 
 Furthermore, during the mapping process of the paired serum samples they all consisted of a 0.01% singleton result, meaning that a 0.01% of the mates were not present. This reason for this could be due to the data being lost during the mapping stage or it could have been lost prior through the pre-processing stages like the assembly. 
-
-What percentage of your reads map back to your contigs? Why do you think that is?
-
-* 
 
 What potential issues can cause mRNA reads not to map properly to genes in the chromosome? 
 
