@@ -88,6 +88,7 @@ By using the command: grep '>' PROKKA (.ffn) (.faa) | wc , I was able to observe
 * The total annotated regions: 142979
 * Protein coding genes: 140228   
 I assume the rest are non-protein coding genes.
+* GC percentage: 38.47
 
 How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
