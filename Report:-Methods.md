@@ -63,6 +63,8 @@ Once the index files were created, the alignment can be carried out.
 The data input for this analysis were the trim paired genome files, which will be used as a reference against the index file made previously.
 Furthermore, the output files of the BWA I directly piped them into a sorted.bam format using the Samtools software.
 
+With the output results ( .bam files) I used the command code: samtools flagstat .bam to interpret these results.
+
 ### Differential expression
 
 HTSeq
